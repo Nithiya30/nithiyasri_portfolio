@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nithiyasri S – AI and Full-Stack Developer</title>
+<meta name="claude:search" content="Personal portfolio of Nithiyasri S, an AI and full-stack developer working across machine learning and web development. Browse about, internship, skills, projects, hackathons, education and contact details. Blue-themed single-page developer portfolio.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f4f8ff;--surface:#ffffff;--ink:#0b1f3a;--muted:#4a5f7d;--line:#d5e2f7;
+  --blue:#1d4ed8;--blue2:#38bdf8;--tint:#e3edff;--hero:#0a1f4d;--hero-ink:#eaf2ff;
+  --head:'Sora',system-ui,sans-serif;--body:'Manrope',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#07111f;--surface:#0e1d33;--ink:#e6efff;--muted:#9bb0d0;--line:#1c3358;--blue:#6ea8ff;--blue2:#38bdf8;--tint:#12284a;--hero:#050d1a;
+}}
+:root[data-theme="dark"]{--bg:#07111f;--surface:#0e1d33;--ink:#e6efff;--muted:#9bb0d0;--line:#1c3358;--blue:#6ea8ff;--blue2:#38bdf8;--tint:#12284a;--hero:#050d1a}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue2);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hero);color:var(--hero-ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font:700 1.05rem var(--head);text-decoration:none}
+nav{display:flex;gap:20px;overflow-x:auto}
+nav a{font-size:.9rem;text-decoration:none;opacity:.85;white-space:nowrap}
+nav a:hover{opacity:1;color:var(--blue2)}
+.hero{background:var(--hero);color:var(--hero-ink);padding:72px 0 88px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#2563eb 0%,transparent 70%);opacity:.55}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+.role{display:inline-block;background:rgba(56,189,248,.15);color:var(--blue2);padding:6px 14px;border-radius:99px;font-weight:600;font-size:.9rem}
+h1{font:800 clamp(2.4rem,6vw,4rem)/1.05 var(--head);margin:18px 0 16px;letter-spacing:-.02em}
+.hero p{max-width:62ch;font-size:1.1rem;line-height:1.75;color:#c4d6f5;margin:0 0 28px}
+.cite{display:block;color:var(--blue2);font-weight:600;margin:-4px 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--blue2);transition:transform .15s}
+.btn.pri{background:var(--blue2);color:#04122b}
+.btn.sec{color:var(--hero-ink)}
+.btn:hover{transform:translateY(-2px)}
+.card-id{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:26px;text-align:center}
+.avatar{width:100%;max-width:340px;aspect-ratio:1/1;height:auto;border-radius:14px;margin:0 auto 18px;display:block;object-fit:cover;object-position:50% 25%;border:4px solid var(--blue2)}
+.card-id b{display:block;font:700 1.15rem var(--head)}
+.card-id span{color:#a9c1e8;font-size:.9rem}
+.card-id ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px;font-size:.9rem;text-align:left}
+.card-id a{text-decoration:none;color:#dbe8ff;overflow-wrap:anywhere}
+.card-id a:hover{color:var(--blue2)}
+section{padding:72px 0}
+section.alt{background:var(--surface);border-block:1px solid var(--line)}
+h2{font:700 clamp(1.7rem,4vw,2.3rem) var(--head);margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 36px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.facts{display:grid;gap:12px;margin:0}
+.facts div{background:var(--tint);border-radius:12px;padding:12px 16px}
+.facts dt{font-size:.8rem;color:var(--muted)}
+.facts dd{margin:0;font-weight:600}
+.timeline{border-left:3px solid var(--blue);padding-left:24px;display:grid;gap:28px}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-33px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px var(--bg)}
+.tl-item h3{margin:0;font:700 1.15rem var(--head)}
+.date{color:var(--blue);font-weight:600;font-size:.9rem}
+ul.plain{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.box h3{margin:0 0 12px;font:700 1rem var(--head);color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--tint);color:var(--ink);padding:5px 12px;border-radius:99px;font-size:.85rem;font-weight:500}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.proj{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.proj h3{margin:0;font:700 1.1rem/1.3 var(--head)}
+.proj p{margin:0;color:var(--muted)}
+.proj .chips{margin-top:auto}
+.tag{align-self:flex-start;font-size:.78rem;font-weight:600;background:var(--blue);color:#fff;padding:3px 10px;border-radius:99px}
+:root:not([data-theme="light"]) .tag{color:#04122b}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.box h4{margin:0 0 4px;font:700 1.05rem var(--head)}
+.box p{margin:0;color:var(--muted)}
+.contact{background:var(--hero);color:var(--hero-ink);text-align:center}
+.contact h2{margin-bottom:12px}
+.contact p{color:#c4d6f5;max-width:52ch;margin:0 auto 28px}
+.contact .btns{justify-content:center}
+footer{background:var(--hero);color:#8fa9d6;text-align:center;padding:20px 24px calc(20px + env(safe-area-inset-bottom,0px));font-size:.85rem;border-top:1px solid rgba(255,255,255,.1)}
+
+.explore{background:var(--blue);color:#fff;border-color:var(--blue);cursor:pointer;font:600 .95rem var(--body);align-self:flex-start;margin-top:4px}
+:root:not([data-theme="light"]) .explore{color:#04122b}
+dialog{border:0;border-radius:18px;padding:0;max-width:640px;width:calc(100% - 32px);max-height:88vh;background:var(--surface);color:var(--ink);box-shadow:0 24px 60px rgba(5,13,26,.45)}
+dialog::backdrop{background:rgba(5,13,26,.65)}
+.pd-in{padding:30px;position:relative;overflow:auto;max-height:88vh}
+.pd-x{position:absolute;top:12px;right:14px;width:38px;height:38px;border-radius:50%;border:0;background:var(--tint);color:var(--ink);font-size:1.4rem;cursor:pointer}
+#pd-body h3{font:700 1.4rem/1.25 var(--head);margin:6px 40px 10px 0}
+#pd-body h4{font:700 .95rem var(--head);color:var(--blue);margin:22px 0 8px}
+#pd-body p{margin:0;color:var(--muted)}
+#pd-body ul{margin:0;padding-left:20px;color:var(--muted)}
+#pd-body li{margin:4px 0}
+.stack{display:grid;gap:8px}
+.stack div{background:var(--tint);border-radius:10px;padding:10px 14px;font-size:.92rem}
+.stack b{display:block}
+.stack span{color:var(--muted)}
+[hidden]{display:none!important}
+.pv-wrap{padding:48px 24px 72px}
+.back{display:inline-block;margin-bottom:18px;color:var(--blue);font-weight:600;text-decoration:none}
+.pv-head h2{margin:8px 0 6px}
+.pv-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:24px;align-items:start}
+.demo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.demo h3,.info h3{margin:0 0 14px;font:700 1.05rem var(--head);color:var(--blue)}
+.demo label{display:block;font-weight:600;font-size:.88rem;margin-bottom:12px}
+.i{display:block;width:100%;margin-top:6px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.btn.ghost{background:transparent;color:var(--blue);border-color:var(--line);cursor:pointer;font:600 .95rem var(--body)}
+.res{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.meter{height:12px;background:var(--tint);border-radius:99px;overflow:hidden;margin:10px 0}
+.meter i{display:block;height:100%}
+.lo{background:#16a34a}.mid{background:#d97706}.hi{background:#dc2626}
+.badge{display:inline-block;padding:3px 10px;border-radius:99px;font-weight:700;font-size:.8rem;color:#fff}
+.note{font-size:.8rem;color:var(--muted);margin:14px 0 0}
+.log{width:100%;border-collapse:collapse;font-size:.82rem;margin-top:12px}
+.log td,.log th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+.stats{display:flex;gap:10px;margin-top:12px}
+.stats div{flex:1;background:var(--tint);border-radius:10px;padding:8px 12px;font-size:.8rem}
+.stats b{display:block;font:700 1.3rem var(--head)}
+.preview{max-width:100%;max-height:200px;border-radius:12px;margin-top:10px}
+.info h3:not(:first-child){margin-top:24px}
+.info p{margin:0;color:var(--muted)}
+.info ul{margin:0;padding-left:20px;color:var(--muted)}
+@media(max-width:760px){.pv-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.hero .wrap,.about{grid-template-columns:1fr}.hero{padding:48px 0 64px}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">Nithiyasri S</a>
+<nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="role">AI and Full-Stack Developer</span>
+    <h1>“The best way to predict the future is to invent it.”</h1>
+    <span class="cite">— Alan Kay</span>
+    <p>Developer working across artificial intelligence and web development. I build complete products end to end: machine learning models, FastAPI backends, SQL databases and responsive React and JavaScript interfaces. My work spans fraud detection that protects job seekers, automated complaint triage, computer vision for skincare and AI-driven cyber defense, always focused on software that is reliable and genuinely useful.</p>
+    <div class="btns"><a class="btn pri" href="#projects">View projects</a><a class="btn sec" href="mailto:subramaninithiyasri6@gmail.com">Email me</a></div>
+  </div>
+  <aside class="card-id">
+    <img class="avatar" src="data:image/jpeg;base64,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" alt="Portrait of Nithiyasri S">
+    <b>Nithiyasri S</b><span>Salem, Tamil Nadu</span>
+    <ul>
+      <li><a href="mailto:subramaninithiyasri6@gmail.com">subramaninithiyasri6@gmail.com</a></li>
+      <li><a href="tel:+917418613518">+91 74186 13518</a></li>
+      <li><a href="https://github.com/Nithiya30" target="_blank" rel="noopener">github.com/Nithiya30</a></li>
+    </ul>
+  </aside>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <h2 style="margin-bottom:32px">About</h2>
+  <div class="about">
+    <div>
+      <p>I'm a developer who builds complete products, from the model and the backend to the interface people actually use. My foundation is in Python, Java and databases, and I work across machine learning, APIs and web applications.</p>
+      <p>My recent work covers NLP for spotting recruitment scams, deep learning for classifying complaints from text and images, a CNN that recommends skincare from photos, and a cyber threat detection system built on deep reinforcement learning.</p>
+      <p>Open to developer, machine learning and full-stack roles where I can design, build and ship software with a strong team.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Degree</dt><dd>B.Tech, AI and Data Science</dd></div>
+      <div><dt>College</dt><dd>Sona College of Technology, Salem</dd></div>
+      <div><dt>CGPA</dt><dd>8.39 / 10</dd></div>
+      <div><dt>Interests</dt><dd>Machine learning, backend APIs, cybersecurity</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+  <h2>Experience</h2><p class="sub">Internship and learning programs</p>
+  <div class="timeline">
+    <div class="tl-item">
+      <span class="date">2026</span>
+      <h3>Pragati: Path to Future, Data Science Track</h3>
+      <div class="date" style="color:var(--muted);font-weight:500">Infosys Springboard</div>
+      <ul class="plain">
+        <li>Completed a 12-week program covering Data Science, Data Visualization, AI Foundations and Python programming.</li>
+        <li>Earned proctored certifications and took part in industry-led sessions on problem-solving and professional skills.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2><p class="sub">Tools I use across my projects</p>
+  <div class="skills">
+    <div class="box"><h3>Machine learning and AI</h3><div class="chips"><span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">NLP</span><span class="chip">CNN</span><span class="chip">Deep Reinforcement Learning</span><span class="chip">Image Processing</span><span class="chip">Data Analysis</span></div></div>
+    <div class="box"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span></div></div>
+    <div class="box"><h3>Backend</h3><div class="chips"><span class="chip">FastAPI</span><span class="chip">REST API</span><span class="chip">Python</span></div></div>
+    <div class="box"><h3>Web</h3><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">React</span></div></div>
+    <div class="box"><h3>Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">SQL</span></div></div>
+    <div class="box"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Sysmon</span><span class="chip">Filebeat</span></div></div>
+  </div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+  <h2>Projects</h2><p class="sub">Selected work</p>
+  <div class="projects">
+<article class="proj"><h3>CareerShield: AI-Based Recruitment Fraud Detection</h3><p>Flags fraudulent job offers by analyzing recruiter emails, company websites, job descriptions and domain information.</p><div class="chips"><span class="chip">Python</span><span class="chip">ML</span><span class="chip">NLP</span><span class="chip">React</span><span class="chip">FastAPI</span><span class="chip">SQL</span></div><a class="btn explore" href="https://claude.ai/artifact/Gn39ZqbEfjk8Jime5egVsa#careershield" target="_blank" rel="noopener">Explore</a></article>
+<article class="proj"><h3>Grievance Classification and Prioritization System</h3><p>Classifies complaints from text or images into departments, ranks urgency and routes them automatically.</p><div class="chips"><span class="chip">Python</span><span class="chip">NLP</span><span class="chip">Deep Learning</span><span class="chip">Image Processing</span><span class="chip">SQL</span></div><a class="btn explore" href="https://claude.ai/artifact/Gn39ZqbEfjk8Jime5egVsa#grievance" target="_blank" rel="noopener">Explore</a></article>
+<article class="proj"><span class="tag">In progress</span><h3>AI-Based Cyber Threat Detection and Prevention System</h3><p>A security system that monitors system activity to detect and prevent known and unknown cyber threats.</p><div class="chips"><span class="chip">Python</span><span class="chip">LNN</span><span class="chip">DRL</span><span class="chip">Sysmon</span><span class="chip">Filebeat</span></div><a class="btn explore" href="https://claude.ai/artifact/Gn39ZqbEfjk8Jime5egVsa#cyber" target="_blank" rel="noopener">Explore</a></article>
+<article class="proj"><h3>AI and ML-Based Skincare Recommendation System</h3><p>A web app that analyzes skin images with a CNN to identify conditions and suggest personalized skincare.</p><div class="chips"><span class="chip">Python</span><span class="chip">CNN</span><span class="chip">Deep Learning</span><span class="chip">HTML/CSS/JS</span></div><a class="btn explore" href="https://claude.ai/artifact/Gn39ZqbEfjk8Jime5egVsa#skincare" target="_blank" rel="noopener">Explore</a></article>
+</div>
+</div></section>
+
+<section id="expertise"><div class="wrap">
+  <h2>Expertise</h2><p class="sub">What I build and deliver</p>
+  <div class="two">
+    <div class="box"><h4>NLP and text intelligence</h4><p>Models that read emails, job posts and complaints to detect fraud, classify intent and rank urgency.</p></div>
+    <div class="box"><h4>Computer vision</h4><p>CNN and image-processing pipelines that turn uploaded photos into classifications and recommendations.</p></div>
+    <div class="box"><h4>AI for cybersecurity</h4><p>Threat detection and automated response using deep reinforcement learning, with Sysmon and Filebeat log pipelines.</p></div>
+    <div class="box"><h4>Web and backend development</h4><p>Responsive interfaces in React, HTML, CSS and JavaScript, on FastAPI and REST backends with SQL databases.</p></div>
+  </div>
+</div></section>
+
+<section id="education" class="alt"><div class="wrap">
+  <h2>Education</h2><p class="sub">Where I've studied</p>
+  <div class="two">
+    <div class="box"><h4>B.Tech, Artificial Intelligence and Data Science</h4><p>Sona College of Technology, Salem<br>Aug 2023 – Present · CGPA 8.39/10</p></div>
+    <div class="box"><h4>Higher Secondary</h4><p>Government Higher Secondary School, Namakkal<br>Jun 2022 – Apr 2023 · 85%</p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Open to new opportunities in AI and web development</h2>
+  <p>If you have an opportunity or a project in mind, I'd like to hear about it.</p>
+  <div class="btns"><a class="btn pri" href="mailto:subramaninithiyasri6@gmail.com">Email me</a><a class="btn sec" href="https://github.com/Nithiya30" target="_blank" rel="noopener">GitHub</a><a class="btn sec" href="tel:+917418613518">Call</a></div>
+</div></section>
+</main>
+<div id="pv" hidden></div>
+<footer>© 2026 Nithiyasri S · subramaninithiyasri6@gmail.com · +91 74186 13518</footer>
+<script>
+const P={"careershield": {"id": "careershield", "title": "CareerShield: AI-Based Recruitment Fraud Detection", "short": "Flags fraudulent job offers by analyzing recruiter emails, company websites, job descriptions and domain information.", "status": "Completed", "overview": "CareerShield is an AI-powered system that identifies fraudulent job opportunities. It looks at several signals together instead of a single message, and gives the user a risk assessment so they can tell genuine recruitment offers from scams.", "features": ["Analyzes recruiter emails for signs of fraud", "Checks the company website and domain information", "Reviews job descriptions for suspicious content", "Produces a risk assessment for each opportunity", "Email integration to check messages users receive"], "stack": [["Python, Machine Learning, NLP", "Model building and text analysis"], ["React", "User-facing web interface"], ["FastAPI", "Backend API"], ["SQL", "Data storage"], ["Email integration", "Reading recruiter emails"]], "tags": ["Python", "ML", "NLP", "React", "FastAPI", "SQL"]}, "grievance": {"id": "grievance", "title": "Grievance Classification and Prioritization System", "short": "Classifies complaints from text or images into departments, ranks urgency and routes them automatically.", "status": "Completed", "overview": "An intelligent grievance management system that accepts complaints as text or images, works out which department they belong to (such as electricity or water supply), ranks them by urgency and routes them to the right department.", "features": ["Accepts complaints submitted as text or images", "Classifies each complaint into a relevant department", "Prioritizes complaints based on urgency", "Routes complaints automatically to the appropriate department"], "stack": [["Python, Machine Learning", "Classification and prioritization"], ["NLP", "Understanding complaint text"], ["Deep Learning, Image Processing", "Handling image complaints"], ["SQL", "Storing and tracking complaints"]], "tags": ["Python", "NLP", "Deep Learning", "Image Processing", "SQL"]}, "cyber": {"id": "cyber", "title": "AI-Based Cyber Threat Detection and Prevention System", "short": "A security system that monitors system activity to detect and prevent known and unknown cyber threats.", "status": "In progress", "overview": "An intelligent security system, currently under development, that continuously monitors system activity to detect and prevent both known and unknown cyber threats. It uses advanced learning models for detection and automated response, supported by system monitoring and log analysis tools.", "features": ["Continuous monitoring of system activities", "Detection of known and unknown threats", "Automated response to detected threats", "Log analysis to support detection"], "stack": [["Python, Machine Learning", "Core detection logic"], ["LNN", "Learning model for threat detection"], ["Deep Reinforcement Learning (DRL)", "Learning automated responses"], ["Sysmon, Filebeat", "System monitoring and log collection"]], "tags": ["Python", "LNN", "DRL", "Sysmon", "Filebeat"]}, "skincare": {"id": "skincare", "title": "AI and ML-Based Skincare Recommendation System", "short": "A web app that analyzes skin images with a CNN to identify conditions and suggest personalized skincare.", "status": "Completed", "overview": "A web-based skincare recommendation system. Users upload a skin image, a Convolutional Neural Network identifies skin-related conditions, and the app gives personalized skincare recommendations.", "features": ["Upload a skin image from the browser", "CNN-based identification of skin conditions", "Personalized skincare recommendations"], "stack": [["Python, CNN, Deep Learning", "Image classification model"], ["Image Processing", "Preparing uploaded images"], ["HTML, CSS, JavaScript", "Web interface"]], "tags": ["Python", "CNN", "Deep Learning", "HTML/CSS/JS"]}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const $=(r,s)=>r.querySelector(s);
+let timer=null;
+const lvl=n=>n<30?['Low','lo']:n<60?['Medium','mid']:['High','hi'];
+const D={
+careershield(el){
+ el.innerHTML=`<label>Recruiter email<input class="i" id="a" placeholder="hr.careers@gmail.com"></label>
+<label>Company website<input class="i" id="b" placeholder="https://company.com"></label>
+<label>Job description<textarea class="i" id="c" rows="5" placeholder="Paste the job post or recruiter message"></textarea></label>
+<div class="row"><button class="btn explore" id="go">Analyze</button><button class="btn ghost" id="ex">Load scam example</button></div><div class="res" id="out" hidden></div>`;
+ $(el,'#ex').onclick=()=>{$(el,'#a').value='hr.global.jobs@gmail.com';$(el,'#b').value='http://global-jobs-hiring.biz';$(el,'#c').value='Urgent hiring! Earn Rs 5000 per day from home. No interview. Pay a registration fee of Rs 1500 to confirm your seat. Contact on WhatsApp.'};
+ $(el,'#go').onclick=()=>{
+  const a=$(el,'#a').value.trim().toLowerCase(),b=$(el,'#b').value.trim().toLowerCase(),c=$(el,'#c').value.toLowerCase();let s=0,r=[];
+  const ed=a.split('@')[1]||'',wd=b.replace(/^https?:\/\//,'').replace(/^www\./,'').split('/')[0];
+  if(/^(gmail|yahoo|outlook|hotmail|rediffmail)\./.test(ed)){s+=25;r.push('Recruiter writes from a free email domain ('+esc(ed)+').')}
+  if(ed&&wd&&!/^(gmail|yahoo|outlook|hotmail|rediffmail)\./.test(ed)&&!ed.endsWith(wd)){s+=25;r.push('Email domain does not match the company website.')}
+  if(!b){s+=15;r.push('No company website was given.')}else if(b.startsWith('http://')){s+=10;r.push('Website does not use HTTPS.')}
+  if(/\.(biz|xyz|top|click)(\/|$)/.test(wd)){s+=10;r.push('Website uses a domain ending often seen in scams.')}
+  let k=0;['registration fee','security deposit','processing fee','pay ','whatsapp','telegram','urgent','no interview','per day','guaranteed','bank details','aadhaar'].forEach(w=>{if(c.includes(w)&&k<40){k+=10;r.push('Job text contains a risky phrase: "'+w.trim()+'".')}});
+  s=Math.min(100,s+k);const [t,cl]=lvl(s);
+  $(el,'#out').hidden=false;$(el,'#out').innerHTML=`<span class="badge ${cl}">${t} risk</span> <b>${s}/100</b><div class="meter"><i class="${cl}" style="width:${s}%"></i></div>`+(r.length?'<ul class="plain">'+r.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'<p class="note">No warning signs found in what you entered.</p>')};
+},
+grievance(el){
+ const q=[];
+ el.innerHTML=`<label>Describe the complaint<textarea class="i" id="c" rows="4" placeholder="e.g. Live wire hanging near the school, sparks seen at night"></textarea></label>
+<label>Photo (optional)<input type="file" accept="image/*" id="f" class="i"></label>
+<div class="row"><button class="btn explore" id="go">Submit complaint</button><button class="btn ghost" id="ex">Try an example</button></div><div class="res" id="out" hidden></div>`;
+ $(el,'#ex').onclick=()=>{$(el,'#c').value='Water pipe burst near the bus stand and the road is flooded since morning.'};
+ const dep={'Electricity':/power|electric|current|transformer|voltage|wire|streetlight|street light|meter/,'Water Supply':/water|pipe|tap|leak|tank|borewell/,'Roads':/road|pothole|traffic|bridge|footpath/,'Sanitation':/garbage|waste|sewage|drain|mosquito|dustbin|sanit/};
+ $(el,'#go').onclick=()=>{
+  const t=$(el,'#c').value.trim().toLowerCase();if(!t){return}
+  let d='General';for(const k in dep)if(dep[k].test(t)){d=k;break}
+  let n=/spark|fire|shock|live wire|accident|flood|burst|hospital|no (water|power|electricity) for|since (morning|yesterday)|days/.test(t)?2:/not working|broken|overflow|leak|blocked|dark/.test(t)?1:0;
+  q.push({t:$(el,'#c').value.trim(),d,n,f:$(el,'#f').files[0]?.name});
+  q.sort((x,y)=>y.n-x.n);
+  const nm=['Low','Medium','High'],cl=['lo','mid','hi'];
+  $(el,'#out').hidden=false;$(el,'#out').innerHTML='<b>Complaint queue (highest priority first)</b><table class="log">'+q.map(x=>`<tr><td><span class="badge ${cl[x.n]}">${nm[x.n]}</span></td><td>${esc(x.t)}${x.f?'<br><small>Image: '+esc(x.f)+'</small>':''}</td><td>Routed to <b>${x.d}</b></td></tr>`).join('')+'</table>';
+  $(el,'#c').value=''};
+},
+cyber(el){
+ const E=[['powershell.exe launched by winword.exe',.9],['Multiple failed logins from 10.0.2.15',.78],['Outbound connection to unknown IP 185.220.x.x',.82],['Registry Run key modified',.6],['USB storage device mounted',.45],['svchost.exe routine activity',.08],['Windows Update service check',.05],['User logon (normal hours)',.1]];
+ el.innerHTML=`<div class="row"><button class="btn explore" id="go">Start monitoring</button></div><div class="stats"><div><b id="n1">0</b>Events</div><div><b id="n2">0</b>Flagged</div><div><b id="n3">0</b>Blocked</div></div><table class="log"><thead><tr><th>Event</th><th>Score</th><th>Action</th></tr></thead><tbody id="tb"></tbody></table>`;
+ let c=[0,0,0],on=false;
+ $(el,'#go').onclick=function(){
+  on=!on;this.textContent=on?'Stop monitoring':'Start monitoring';clearInterval(timer);
+  if(on)timer=setInterval(()=>{
+   const [m,b]=E[Math.floor(Math.random()*E.length)],s=Math.max(0,Math.min(.99,b+(Math.random()-.5)*.2));
+   const a=s>.75?['Blocked','hi']:s>.5?['Flagged','mid']:['Normal','lo'];
+   c[0]++;if(a[0]=='Flagged')c[1]++;if(a[0]=='Blocked')c[2]++;
+   $(el,'#n1').textContent=c[0];$(el,'#n2').textContent=c[1];$(el,'#n3').textContent=c[2];
+   const tb=$(el,'#tb');tb.insertAdjacentHTML('afterbegin',`<tr><td>${m}</td><td>${s.toFixed(2)}</td><td><span class="badge ${a[1]}">${a[0]}</span></td></tr>`);
+   while(tb.rows.length>8)tb.deleteRow(-1)},900)};
+},
+skincare(el){
+ el.innerHTML=`<label>Upload a skin image<input type="file" accept="image/*" id="f" class="i"></label><img class="preview" id="pv" alt="" hidden>
+<div class="row"><button class="btn explore" id="go">Analyze image</button></div><div class="res" id="out" hidden></div>`;
+ const f=$(el,'#f');
+ f.onchange=()=>{const x=f.files[0];if(!x)return;const r=new FileReader();r.onload=()=>{const i=$(el,'#pv');i.src=r.result;i.hidden=false};r.readAsDataURL(x)};
+ const R=[['Oily skin',['Use a gentle gel cleanser twice a day','Choose a light, oil-free moisturizer','Use sunscreen labelled non-comedogenic']],['Dry skin',['Use a creamy, fragrance-free cleanser','Apply a rich moisturizer after washing','Use sunscreen every morning']],['Normal skin',['Keep a simple cleanse and moisturize routine','Use sunscreen every morning','Drink enough water']]];
+ $(el,'#go').onclick=()=>{
+  const x=f.files[0],o=$(el,'#out');o.hidden=false;
+  if(!x){o.innerHTML='<p class="note">Choose an image first.</p>';return}
+  o.innerHTML='<p>Preprocessing image, running the CNN…</p>';
+  setTimeout(()=>{const r=R[x.size%3];o.innerHTML=`<b>Sample result: ${r[0]}</b><ul class="plain">${r[1].map(t=>'<li>'+t+'</li>').join('')}</ul>`},900)};
+}};
+const NOTE={careershield:'Demo with simple rules to show the flow. The actual project uses a trained ML and NLP model.',grievance:'Demo with keyword rules. The actual project uses ML, NLP and deep learning, including image classification.',cyber:'Simulated event stream for illustration. The actual project is in progress and uses LNN, DRL, Sysmon and Filebeat.',skincare:'Sample output for illustration only, not a medical diagnosis. The actual project uses a trained CNN.'};
+function render(id){
+ const p=P[id],pv=document.getElementById('pv');
+ pv.innerHTML=`<div class="wrap pv-wrap"><div class="pv-head"><span class="tag">${esc(p.status)}</span><h2>${esc(p.title)}</h2></div>
+<div class="pv-grid"><div class="demo"><h3>Try the interface</h3><div id="demo"></div><p class="note">${NOTE[id]}</p></div>
+<div class="info"><h3>Overview</h3><p>${esc(p.overview)}</p><h3>What it does</h3><ul>${p.features.map(f=>'<li>'+esc(f)+'</li>').join('')}</ul><h3>Technologies</h3><ul>${p.stack.map(s=>'<li><b>'+esc(s[0])+'</b>: '+esc(s[1])+'</li>').join('')}</ul></div></div></div>`;
+ D[id]($(pv,'#demo'));document.title=p.title+' – Nithiyasri S';
+}
+function route(){
+ clearInterval(timer);
+ const id=location.hash.slice(1),m=document.querySelector('main'),pv=document.getElementById('pv');
+ const hd=document.querySelector('header'),ft=document.querySelector('footer');
+ if(P[id]){m.hidden=hd.hidden=ft.hidden=true;pv.hidden=false;render(id);scrollTo(0,0)}
+ else{pv.hidden=true;m.hidden=hd.hidden=ft.hidden=false;document.title='Nithiyasri S – AI and Full-Stack Developer';const t=id&&document.getElementById(id);if(t)t.scrollIntoView()}
+}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
